@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <h1>K25_CNTT_HN</h1>
+  <p class="subtitle">Toast Notification System</p>
+
+  <div class="card">
+    <div class="buttons">
+      <button class="success" onclick="showToast('success')">Success</button>
+      <button class="error" onclick="showToast('error')">Error</button>
+      <button class="info" onclick="showToast('info')">Info</button>
+      <button class="warning" onclick="showToast('warning')">Warning</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast-container"></div>
+
+<script src="./script.js"></script>
+</body>
+</html>
